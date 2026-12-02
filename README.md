@@ -1,57 +1,55 @@
-<h2 align="center">Hi, I'm Ilyas 👋</h2>
+# Ilyas Abbas
 
-<p align="center">
-  <b>I teach machines to see, then build the products around what they see.</b><br>
-  Computer vision &amp; full-stack engineer · Algiers 🇩🇿 · M.Sc. Computer Vision, USTHB (2026)
-</p>
+Computer vision and full-stack engineer, based in Algiers.
 
-<p align="center">
-  <a href="https://ilyas-abbas-portfolio.vercel.app">Portfolio</a> ·
-  <a href="mailto:ilyas.abbas.dev@gmail.com">ilyas.abbas.dev@gmail.com</a>
-</p>
+I finished my Master's in Computer Vision at USTHB in 2026. The part I enjoy most is what comes after
+the model works: putting it behind an API, building the screen someone actually uses, and making the whole
+thing hold up with real data.
 
-```python
-ilyas = {
-    "based_in":    "Algiers, Algeria",
-    "focus":       ["computer vision", "multimodal AI", "full-stack products"],
-    "pipeline":    "pixels → models → APIs → interfaces people actually use",
-    "looking_for": "CV / AI engineer or full-stack roles, in Algeria or remote",
-}
-```
+I'm looking for computer vision / AI engineering or full-stack work, in Algeria or remote.
 
----
+## What I've been building
 
-### 🔭 Things I've built
+### Insurance claims, double-checked
+*Master's thesis at Alliance Assurances, with one teammate*
 
-**🚗 Vehicle insurance claim review**: Master's thesis at Alliance Assurances, built in a team of two<br>
-A multimodal, human-in-the-loop system that cross-checks expert reports against claim photos, video and documents.
-Its best report–photo check reaches **89.3% accuracy** on 178 human-verified labels.<br>
-`YOLO` `OCR` `SigLIP` `Vision-language models` `FastAPI` `Next.js` `Flutter`
+An insurance expert writes a report on a damaged car. Does the damage they describe actually show up in
+the photos? Does it match the video and the paperwork? We built a system that checks, and leaves the final
+call to a person. Our best report-to-photo check is right 89.3% of the time on 178 cases we verified by hand.
 
-**📰 [123 Bledna](https://123bledna.com)**: a live news and community platform for Algerians in Arabic, French and English<br>
-An AI pipeline clusters stories from RSS feeds and summarises them with Gemini.<br>
-`Laravel 12` `React 19` `TypeScript` `Inertia SSR` `PostgreSQL`
+YOLO, OCR, SigLIP and vision-language models, served with FastAPI, with Next.js and Flutter front ends.
 
-**🤝 [SAWEM](https://web-production-ea243.up.railway.app)**: a marketplace where the price is a conversation<br>
-Offers, chat and AI content moderation, all built around negotiation.<br>
-`Laravel` `React` `PostgreSQL`
+### [123 Bledna](https://123bledna.com)
 
-**🏛️ [Amezruy](https://github.com/Ilyas-Abbas/History-algeria)**: Algerian history as an interactive timeline<br>
-53 events, a map by era, search, and a quiz to test what you learned.<br>
-`Next.js` `Static site`
+News and community for Algerians, in Arabic, French and English. It pulls stories from RSS feeds,
+groups the ones about the same event, and has Gemini write the summary.
 
-**🐧 [fedora-dev-environment](https://github.com/Ilyas-Abbas/fedora-dev-environment)**: my whole dev machine in one idempotent script<br>
-Runtimes, a local Postgres, git hooks with gitleaks, and a sandboxed AI-agent setup.<br>
-`Fedora` `PostgreSQL` `gitleaks`
+Laravel 12, React 19, TypeScript, Inertia SSR, PostgreSQL.
 
----
+### [SAWEM](https://web-production-ea243.up.railway.app)
 
-### 🧰 Toolbox
+A marketplace built for haggling. You make an offer, talk it over in the chat, and an AI moderator
+keeps an eye on what gets posted.
 
-| Vision & AI | Backend | Frontend | Infra |
-|---|---|---|---|
-| Python · PyTorch · OpenCV · YOLO | FastAPI · PHP · Laravel · PostgreSQL | TypeScript · React · Next.js | Docker · Linux |
+Laravel, React, PostgreSQL.
 
----
+### [Amezruy](https://github.com/Ilyas-Abbas/History-algeria)
 
-<p align="center"><i>Curious how any of these work under the hood? Let's talk. I love walking through the details.</i></p>
+Algerian history on one page: 53 events on a timeline, a map that follows the eras, search, and a quiz.
+
+Next.js, exported as a static site.
+
+### [fedora-dev-environment](https://github.com/Ilyas-Abbas/fedora-dev-environment)
+
+My machine, written down. One script sets up everything: runtimes, a local Postgres, gitleaks in the
+git hooks, and a sandbox for AI coding agents. Run it twice and nothing breaks.
+
+## What I work with
+
+Python, PyTorch, OpenCV, YOLO, FastAPI on the model side.
+TypeScript, React, Next.js, PHP, Laravel, PostgreSQL on the product side.
+Docker and Linux underneath both.
+
+## Say hi
+
+[Portfolio](https://ilyas-abbas-portfolio.vercel.app) · ilyas.abbas.dev@gmail.com
