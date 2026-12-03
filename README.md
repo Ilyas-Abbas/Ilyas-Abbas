@@ -33,7 +33,7 @@ keeps an eye on what gets posted.
 
 Laravel, React, PostgreSQL.
 
-### [Amezruy](https://github.com/Ilyas-Abbas/History-algeria)
+### [Amezruy](https://amezruy-six.vercel.app/)
 
 Algerian history on one page: 53 events on a timeline, a map that follows the eras, search, and a quiz.
 
